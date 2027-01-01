@@ -24,7 +24,7 @@ Docker Hub. See the upstream [README](https://github.com/google/cadvisor/blob/ma
 
 ## Features
 
-- cAdvisor `0.60.6`, `FROM ghcr.io/google/cadvisor:${CADVISOR_VERSION}`, so runtime behavior matches that upstream tag
+- cAdvisor `0.62.0`, `FROM ghcr.io/google/cadvisor:${CADVISOR_VERSION}`, so runtime behavior matches that upstream tag
 - UI and API listen on port `8080` inside the container
 - Only the modern GHCR tags are republished. Before cAdvisor `v0.53.0` the registry was `gcr.io/cadvisor/cadvisor`
 
@@ -39,7 +39,7 @@ docker run -d --name cadvisor --privileged --device=/dev/kmsg \
   --volume=/var/lib/docker/:/var/lib/docker:ro \
   --volume=/dev/disk/:/dev/disk:ro \
   --publish=8080:8080 \
-  dockette/cadvisor:0.60.6
+  dockette/cadvisor:0.62.0
 
 # Open the UI
 open http://localhost:8080
@@ -58,14 +58,14 @@ reduce privileges for your environment, see the upstream
 
 | Version | Release |
 |---------|---------|
-| `dockette/cadvisor:0.60.6-YYYY.MM.DD` | release `YYYY.MM.DD` |
-| `dockette/cadvisor:0.60.6` | latest release |
+| `dockette/cadvisor:0.62.0-YYYY.MM.DD` | release `YYYY.MM.DD` |
+| `dockette/cadvisor:0.62.0` | latest release |
 | `dockette/cadvisor:YYYY.MM.DD` | release `YYYY.MM.DD` |
 | `dockette/cadvisor:latest` | latest build of `master` |
 
-Image tags use the numeric form of the upstream version (`0.60.6`). Upstream GitHub
-[releases](https://github.com/google/cadvisor/releases) use a `v` prefix (`v0.60.6`). All versions build on
-`ghcr.io/google/cadvisor:0.60.6`, pinned in `VERSION` and in the `Dockerfile`. Releases are listed on
+Image tags use the numeric form of the upstream version (`0.62.0`). Upstream GitHub
+[releases](https://github.com/google/cadvisor/releases) use a `v` prefix (`v0.62.0`). All versions build on
+`ghcr.io/google/cadvisor:0.62.0`, pinned in `VERSION` and in the `Dockerfile`. Releases are listed on
 [GitHub](https://github.com/dockette/cadvisor/releases) and tags on
 [Docker Hub](https://hub.docker.com/r/dockette/cadvisor/tags/).
 
